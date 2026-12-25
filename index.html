@@ -172,6 +172,18 @@
         .area-group{max-width:800px;margin:0 auto 1.4rem;text-align:center}
         .area-group h3{font-family:'Cinzel',serif;font-size:1rem;letter-spacing:1px;color:var(--gold);margin-bottom:.6rem}
         .area-group .areas{margin:0 auto}
+
+        /* Sticky call / WhatsApp bar (mobile only) */
+        .sticky-cta{display:none}
+        @media(max-width:768px){
+            .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:150;gap:.5rem;padding:.55rem .7rem calc(.55rem + env(safe-area-inset-bottom));background:rgba(10,12,20,.97);border-top:1px solid var(--gold)}
+            .sticky-cta a{flex:1;text-align:center;padding:.8rem .3rem;border-radius:6px;font-weight:700;text-decoration:none;font-size:.95rem}
+            .sticky-cta .sc-call{background:var(--gold);color:#000}
+            .sticky-cta .sc-wa{background:#25d366;color:#fff}
+            .sticky-cta .sc-quote{border:1px solid var(--gold);color:var(--gold)}
+            body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+            .whatsapp-float{display:none}
+        }
     </style>
 </head>
 <body>
@@ -192,11 +204,13 @@
             <p>Professional painting and decorating for homes and businesses. Careful preparation, clean workmanship and a quality finish — with clear quotes and reliable service from start to finish.</p>
             
             <div class="trust-row">
-                <span class="stars">★★★★★ 5.0 (15 reviews)</span>
+                <span class="stars">★★★★★ 5.0 on Google (15 reviews)</span>
                 <span style="color:var(--text-muted)">•</span>
-                <span>15 Genuine Customer Reviews</span>
+                <span>Checkatrade 9.83/10</span>
                 <span style="color:var(--text-muted)">•</span>
-                <span>Checkatrade Approved</span>
+                <span>Fully insured</span>
+                <span style="color:var(--text-muted)">•</span>
+                <span>Mirka dustless sanding</span>
             </div>
 
             <div>
@@ -206,7 +220,7 @@
             <div class="location-tag">📍 Covering: NW10, Harrow, Northwood, Pinner, Hampstead, Ealing, Chiswick, Watford and across North West &amp; West London</div>
         </div>
         <div class="hero-img">
-            <img src="images/exterior-painting-victorian-terrace-london.jpg" alt="Exterior painting of a Victorian terrace in London by The Remis Touch">
+            <img width="1200" height="1600" src="images/exterior-painting-victorian-terrace-london.jpg" alt="Exterior painting of a Victorian terrace in London by The Remis Touch" fetchpriority="high" decoding="async">
         </div>
     </section>
 
@@ -216,6 +230,13 @@
         <span>✓ Fully Insured & Reliable</span>
         <span>✓ Clear Upfront Pricing</span>
     </div>
+
+    <section class="section" style="padding-top:0;padding-bottom:2rem">
+        <figure style="max-width:520px;margin:0 auto;text-align:center">
+            <img width="900" height="1600" src="images/before-after-walls-repainted-grey.jpg" alt="Before and after of interior walls repainted light grey" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--border)" decoding="async">
+            <figcaption style="margin-top:.6rem;color:var(--text-muted);font-size:.95rem">Before and after: interior wall repaint. <a href="#gallery" style="color:var(--gold)">See more of our work</a></figcaption>
+        </figure>
+    </section>
 
     <section class="section">
         <div class="section-header"><h2>Painting & Decorating Services</h2><div class="divider"></div></div>
@@ -235,27 +256,27 @@
     </section>
 
     <!-- Complete Project Gallery with all 18 Images -->
-    <section class="section" style="padding-top:0">
+    <section id="gallery" class="section" style="padding-top:0">
         <div class="section-header"><h2>Recent Painting & Decorating Work</h2><div class="divider"></div></div>
         <div class="image-grid">
-            <button class="portfolio-item"><img src="images/pool-hall-before-painting.jpg" alt="Indoor pool hall before painting, with covered pool and tiled floor" loading="lazy"><span class="portfolio-overlay"><span>Pool Hall: Before</span></span></button>
-            <button class="portfolio-item"><img src="images/pool-hall-floors-protected-before-painting.jpg" alt="Pool hall floors and pool edges covered with protective paper and taped before painting" loading="lazy"><span class="portfolio-overlay"><span>Pool Hall: Floors Protected</span></span></button>
-            <button class="portfolio-item"><img src="images/pool-hall-after-painting.jpg" alt="Indoor pool hall after painting, with white walls and layered ceiling mouldings" loading="lazy"><span class="portfolio-overlay"><span>Pool Hall: Finished</span></span></button>
-            <button class="portfolio-item"><img src="images/hallway-before-painting.jpg" alt="Long hallway before painting, with marked walls and a ladder at the far end" loading="lazy"><span class="portfolio-overlay"><span>Hallway: Before</span></span></button>
-            <button class="portfolio-item"><img src="images/hallway-floor-protected-prepared-for-painting.jpg" alt="Hallway with floor covered in protective board and taped, walls prepared for painting" loading="lazy"><span class="portfolio-overlay"><span>Hallway: Protected & Prepped</span></span></button>
-            <button class="portfolio-item"><img src="images/hallway-after-painting-grey-walls-white-mouldings.jpg" alt="Hallway after painting, with grey walls and crisp white coving and door frames" loading="lazy"><span class="portfolio-overlay"><span>Hallway: Finished</span></span></button>
-            <button class="portfolio-item"><img src="images/bedroom-furniture-covered-floor-protected.jpg" alt="Bedroom with furniture wrapped in plastic and floor covered in protective paper" loading="lazy"><span class="portfolio-overlay"><span>Bedroom: Fully Protected</span></span></button>
-            <button class="portfolio-item"><img src="images/railings-rust-removal-wire-brush.jpg" alt="Painter removing rust from front railings with a wire brush before painting" loading="lazy"><span class="portfolio-overlay"><span>Railings: Rust Removal & Prep</span></span></button>
-            <button class="portfolio-item"><img src="images/open-plan-kitchen-living-roof-lantern-painted.jpg" alt="Open-plan kitchen and living room with a roof lantern and freshly painted walls" loading="lazy"><span class="portfolio-overlay"><span>Open-Plan Kitchen & Living</span></span></button>
-            <button class="portfolio-item"><img src="images/living-room-roof-lantern-painted-ceiling-walls.jpg" alt="Living room with roof lantern and freshly painted ceiling and walls" loading="lazy"><span class="portfolio-overlay"><span>Living Room: Ceiling & Walls</span></span></button>
-            <button class="portfolio-item"><img src="images/entrance-hall-staircase-painted-spindles.jpg" alt="Entrance hall with painted white staircase spindles and mouldings" loading="lazy"><span class="portfolio-overlay"><span>Entrance Hall & Staircase</span></span></button>
-            <button class="portfolio-item"><img src="images/large-living-room-painted.jpg" alt="Large living room with painted walls, coving and stepped ceiling" loading="lazy"><span class="portfolio-overlay"><span>Living Room Finish</span></span></button>
-            <button class="portfolio-item"><img src="images/kitchen-cabinets-painted-sage-green.jpg" alt="Kitchen cabinets painted sage green in North West London" loading="lazy"><span class="portfolio-overlay"><span>Kitchen Cabinet Painting</span></span></button>
-            <button class="portfolio-item"><img src="images/exterior-painting-victorian-terrace-london.jpg" alt="Exterior painting of a Victorian terrace bay window in London" loading="lazy"><span class="portfolio-overlay"><span>Exterior Painting</span></span></button>
-            <button class="portfolio-item"><img src="images/exterior-repaint-cream-house-red-door.jpg" alt="Exterior repaint of a house in cream with a red front door" loading="lazy"><span class="portfolio-overlay"><span>Exterior Repaint</span></span></button>
-            <button class="portfolio-item"><img src="images/hallway-stairs-woodwork-painted.jpg" alt="Hallway, stairs and white woodwork freshly painted" loading="lazy"><span class="portfolio-overlay"><span>Hallway, Stairs & Woodwork</span></span></button>
-            <button class="portfolio-item"><img src="images/before-after-walls-repainted-grey.jpg" alt="Before and after of interior walls repainted light grey" loading="lazy"><span class="portfolio-overlay"><span>Before & After: Wall Repaint</span></span></button>
-            <button class="portfolio-item"><img src="images/before-after-room-walls-repainted.jpg" alt="Before and after of a room with marked walls repainted" loading="lazy"><span class="portfolio-overlay"><span>Before & After: Room Repaint</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/pool-hall-before-painting.jpg" alt="Indoor pool hall before painting, with covered pool and tiled floor" loading="lazy"><span class="portfolio-overlay"><span>Pool Hall: Before</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/pool-hall-floors-protected-before-painting.jpg" alt="Pool hall floors and pool edges covered with protective paper and taped before painting" loading="lazy"><span class="portfolio-overlay"><span>Pool Hall: Floors Protected</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/pool-hall-after-painting.jpg" alt="Indoor pool hall after painting, with white walls and layered ceiling mouldings" loading="lazy"><span class="portfolio-overlay"><span>Pool Hall: Finished</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/hallway-before-painting.jpg" alt="Long hallway before painting, with marked walls and a ladder at the far end" loading="lazy"><span class="portfolio-overlay"><span>Hallway: Before</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/hallway-floor-protected-prepared-for-painting.jpg" alt="Hallway with floor covered in protective board and taped, walls prepared for painting" loading="lazy"><span class="portfolio-overlay"><span>Hallway: Protected & Prepped</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/hallway-after-painting-grey-walls-white-mouldings.jpg" alt="Hallway after painting, with grey walls and crisp white coving and door frames" loading="lazy"><span class="portfolio-overlay"><span>Hallway: Finished</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/bedroom-furniture-covered-floor-protected.jpg" alt="Bedroom with furniture wrapped in plastic and floor covered in protective paper" loading="lazy"><span class="portfolio-overlay"><span>Bedroom: Fully Protected</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/railings-rust-removal-wire-brush.jpg" alt="Painter removing rust from front railings with a wire brush before painting" loading="lazy"><span class="portfolio-overlay"><span>Railings: Rust Removal & Prep</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/open-plan-kitchen-living-roof-lantern-painted.jpg" alt="Open-plan kitchen and living room with a roof lantern and freshly painted walls" loading="lazy"><span class="portfolio-overlay"><span>Open-Plan Kitchen & Living</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/living-room-roof-lantern-painted-ceiling-walls.jpg" alt="Living room with roof lantern and freshly painted ceiling and walls" loading="lazy"><span class="portfolio-overlay"><span>Living Room: Ceiling & Walls</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/entrance-hall-staircase-painted-spindles.jpg" alt="Entrance hall with painted white staircase spindles and mouldings" loading="lazy"><span class="portfolio-overlay"><span>Entrance Hall & Staircase</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/large-living-room-painted.jpg" alt="Large living room with painted walls, coving and stepped ceiling" loading="lazy"><span class="portfolio-overlay"><span>Living Room Finish</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/kitchen-cabinets-painted-sage-green.jpg" alt="Kitchen cabinets painted sage green in North West London" loading="lazy"><span class="portfolio-overlay"><span>Kitchen Cabinet Painting</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/exterior-painting-victorian-terrace-london.jpg" alt="Exterior painting of a Victorian terrace bay window in London" loading="lazy"><span class="portfolio-overlay"><span>Exterior Painting</span></span></button>
+            <button class="portfolio-item"><img width="900" height="1600" src="images/exterior-repaint-cream-house-red-door.jpg" alt="Exterior repaint of a house in cream with a red front door" loading="lazy"><span class="portfolio-overlay"><span>Exterior Repaint</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/hallway-stairs-woodwork-painted.jpg" alt="Hallway, stairs and white woodwork freshly painted" loading="lazy"><span class="portfolio-overlay"><span>Hallway, Stairs & Woodwork</span></span></button>
+            <button class="portfolio-item"><img width="900" height="1600" src="images/before-after-walls-repainted-grey.jpg" alt="Before and after of interior walls repainted light grey" loading="lazy"><span class="portfolio-overlay"><span>Before & After: Wall Repaint</span></span></button>
+            <button class="portfolio-item"><img width="900" height="1600" src="images/before-after-room-walls-repainted.jpg" alt="Before and after of a room with marked walls repainted" loading="lazy"><span class="portfolio-overlay"><span>Before & After: Room Repaint</span></span></button>
         </div>
     </section>
 
@@ -293,8 +314,9 @@
                 <div class="form-group"><label>Your Name *</label><input type="text" name="name" required></div>
                 <div class="form-group"><label>Phone / WhatsApp *</label><input type="tel" name="phone" required placeholder="07..."></div>
                 <div class="form-group"><label>Postcode / Area *</label><input type="text" name="location" required placeholder="NW10, Willesden, etc"></div>
-                <div class="form-group"><label>Service</label><select name="service"><option>Painting & Decorating</option><option>Exterior Painting</option><option>Fence / Railing Painting</option></select></div>
+                <div class="form-group"><label>Service</label><select name="service"><option>Interior painting &amp; decorating</option><option>Exterior painting</option><option>Kitchen cabinet painting</option><option>Fence, gate or railing painting</option><option>Other painting job</option></select></div>
                 <div class="form-group"><label>Job Description *</label><textarea name="message" rows="4" required placeholder="What needs painting? Approx size?"></textarea></div>
+                <p style="text-align:center;margin:0 0 .8rem;font-size:.9rem;color:var(--text-muted)">Tip: send photos of the job on <a href="https://wa.me/447539371010?text=Hi%20Remis%2C%20here%20are%20photos%20for%20a%20painting%20quote" style="color:#25d366">WhatsApp</a> for a faster, more accurate quote.</p>
                 <button type="submit" id="submit-btn" class="btn-gold" style="width:100%">Send Quote Request</button>
                 <div id="form-status"></div>
                 <p style="text-align:center;margin-top:1rem;font-size:0.85rem;color:var(--text-muted)">Or call directly: <a href="tel:+447539371010" style="color:var(--gold)">07539 371010</a> | <a href="https://wa.me/447539371010" style="color:#25d366">WhatsApp</a> | <a href="mailto:info@theremistouch.co.uk" style="color:var(--gold)">Email</a></p>
@@ -307,6 +329,8 @@
             </form>
         </div>
     </section>
+
+    <div class="sticky-cta" role="navigation" aria-label="Contact The Remis Touch"><a class="sc-call" href="tel:+447539371010">📞 Call</a><a class="sc-wa" href="https://wa.me/447539371010?text=Hi%20Remis%2C%20I%20need%20a%20painting%20quote">💬 WhatsApp</a><a class="sc-quote" href="#contact">Free quote</a></div>
 
     <a href="https://wa.me/447539371010?text=Hi%20Remis%2C%20quote%20for%20painting%20in%20..." target="_blank" class="whatsapp-float">💬 <span>WhatsApp</span></a>
 
@@ -338,9 +362,9 @@
             btn.disabled=true;btn.innerText='Sending...';
             try{
                 const res=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
-                if(res.ok){statusEl.className='success';statusEl.innerText='Thanks! We will call you back within 2 hours on 07539 371010';statusEl.style.display='block';form.reset();}
+                if(res.ok){window.rtEvent&&window.rtEvent('generate_lead',{form_id:'quote'});statusEl.className='success';statusEl.innerText='Thanks! We will call you back within 2 hours on 07539 371010';statusEl.style.display='block';form.reset();}
                 else throw new Error();
-            }catch{statusEl.className='error';statusEl.innerText='Form error - please call 07539 371010 or WhatsApp us directly.';statusEl.style.display='block';}
+            }catch{window.rtEvent&&window.rtEvent('quote_form_error',{form_id:'quote'});statusEl.className='error';statusEl.innerText='Form error - please call 07539 371010 or WhatsApp us directly.';statusEl.style.display='block';}
             finally{btn.disabled=false;btn.innerText='Send Quote Request';}
         });
     </script>
@@ -358,6 +382,30 @@
             function close(){lb.style.display='none';im.src='';}
             lb.addEventListener('click',close);
             document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+        })();
+    </script>
+    <script>
+        (function(){
+            function ev(n,p){try{gtag('event',n,Object.assign({page_path:location.pathname,transport_type:'beacon'},p||{}));}catch(e){}}
+            window.rtEvent=ev;
+            function where(el){
+                if(el.closest('.sticky-cta'))return 'sticky_bar';
+                if(el.closest('header'))return 'header';
+                if(el.closest('.hero'))return 'hero';
+                if(el.closest('#contact'))return 'quote_form';
+                if(el.closest('footer'))return 'footer';
+                if(el.closest('.whatsapp-float'))return 'floating_button';
+                return 'page';
+            }
+            document.addEventListener('click',function(e){
+                var a=e.target.closest&&e.target.closest('a[href]'); if(!a)return;
+                var h=a.getAttribute('href')||'';
+                if(h.indexOf('tel:')===0)ev('click_to_call',{link_location:where(a)});
+                else if(h.indexOf('wa.me')>-1)ev('click_whatsapp',{link_location:where(a)});
+                else if(h.indexOf('mailto:')===0)ev('click_email',{link_location:where(a)});
+            });
+            var f=document.getElementById('contact-form'),started=false;
+            if(f)f.addEventListener('focusin',function(){if(!started){started=true;ev('quote_form_start',{form_id:'quote'});}});
         })();
     </script>
 </body>
