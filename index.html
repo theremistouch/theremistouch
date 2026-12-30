@@ -80,8 +80,8 @@
         *{margin:0;padding:0;box-sizing:border-box;font-family:'Plus Jakarta Sans',sans-serif}
         body{background:var(--bg-dark);color:var(--text-main);line-height:1.7;overflow-x:hidden}
         
-        header{padding:0.8rem 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);background:rgba(11,15,25,0.98);backdrop-filter:blur(10px);position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:0.8rem}
-        .brand-title{font-family:'Cinzel',serif;font-size:1.4rem;font-weight:700;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+        header{padding:1.1rem 5%;display:flex;justify-content:center;text-align:center;align-items:center;border-bottom:1px solid var(--border);background:rgba(11,15,25,0.98);backdrop-filter:blur(10px);position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:0.8rem}
+        .brand-title{font-family:'Cinzel',serif;font-size:1.75rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;text-align:center;margin:0 auto;color:var(--gold);color:var(--gold);text-transform:uppercase}
         .header-contact{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
         .phone-link{color:var(--text-main);text-decoration:none;font-weight:700;font-size:1rem;background:rgba(212,175,55,0.15);padding:0.5rem 1rem;border-radius:4px;border:1px solid var(--border)}
         .phone-link:hover{color:var(--gold)}
@@ -159,7 +159,7 @@
         #lightbox button{position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;background:var(--gold);color:#000;border:0;border-radius:4px;padding:.6rem 1rem;font-weight:700;cursor:pointer}
         @media(max-width:900px){
             header{position:static;padding:.6rem 4%;justify-content:center}
-            .brand-title{font-size:1.15rem}
+            .brand-title{font-size:1.35rem;text-align:center;color:var(--gold);text-transform:uppercase;letter-spacing:2px}
             .header-contact{gap:.5rem;justify-content:center;flex-wrap:nowrap}
             .phone-link,.header-contact .btn-gold{padding:.45rem .65rem;font-size:.78rem;letter-spacing:0}
         }
@@ -169,7 +169,7 @@
         details.faq{border:1px solid var(--border);background:var(--card-bg);border-radius:8px;padding:1rem 1.2rem;margin:0 auto .8rem;max-width:800px}
         details.faq summary{cursor:pointer;font-weight:700}
         details.faq p{margin-top:.6rem;color:var(--text-muted)}
-        .area-group{max-width:800px;margin:0 auto 1.4rem;text-align:center}
+        .area-group{max-width:800px;margin:0 auto 1.4rem;text-align:center} .areas a,.areas a:visited{color:var(--text-main);text-decoration:none} .areas a:hover,.areas a:focus-visible{color:var(--gold);text-decoration:none} .areas span:has(a):hover{border-color:var(--gold)}
         .area-group h3{font-family:'Cinzel',serif;font-size:1rem;letter-spacing:1px;color:var(--gold);margin-bottom:.6rem}
         .area-group .areas{margin:0 auto}
 
@@ -190,12 +190,7 @@
 
     <header>
         <div class="brand-title">The Remis Touch</div>
-        <div class="header-contact">
-            <a href="tel:+447539371010" class="phone-link">📞 07539 371010</a>
-            <a href="https://wa.me/447539371010?text=Hi%20Remis%2C%20I%20need%20a%20painter%20quote" class="btn-gold btn-gold-whatsapp">WhatsApp</a>
-            <a href="#contact" class="btn-gold">Book Your Home Vision Consultation</a>
-        </div>
-    </header>
+        </header>
 
     <section class="hero">
         <div>
@@ -213,10 +208,7 @@
                 <span>Mirka dustless sanding</span>
             </div>
 
-            <div>
-                <a href="tel:+447539371010" class="btn-gold">Call 07539 371010</a>
-                <a href="https://wa.me/447539371010" class="btn-gold btn-gold-whatsapp">💬 Book Your Home Vision Consultation</a>
-            </div>
+            
             <div class="location-tag">📍 Covering: Northwood, Notting Hill, Kensington, Chelsea, Hampstead, St John's Wood, Maida Vale, Richmond, Pinner, Willesden NW10 &amp; nearby North &amp; West London</div>
         </div>
         <div class="hero-img">
