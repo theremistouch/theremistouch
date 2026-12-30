@@ -76,7 +76,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <style>
-        :root { --bg-dark: #0b0f19; --card-bg: #161c2d; --gold: #d4af37; --gold-hover: #f3e5ab; --text-main: #f3f4f6; --text-muted: #a1a8b6; --border: rgba(212,175,55,0.2); }
+        :root { --bg-dark: #111111; --card-bg: #1b1b1b; --gold: #d4af37; --gold-hover: #f3e5ab; --text-main: #f3f4f6; --text-muted: #a1a8b6; --border: rgba(212,175,55,0.2); }
         *{margin:0;padding:0;box-sizing:border-box;font-family:'Plus Jakarta Sans',sans-serif}
         body{background:var(--bg-dark);color:var(--text-main);line-height:1.7;overflow-x:hidden}
         
@@ -115,7 +115,7 @@
         .card p{color:var(--text-muted);font-size:0.95rem}
         
         .image-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
-        .portfolio-item{position:relative;border-radius:8px;overflow:hidden;border:1px solid var(--border);height:280px;background:#161c2d;cursor:pointer;width:100%;padding:0}
+        .portfolio-item{position:relative;border-radius:8px;overflow:hidden;border:1px solid var(--border);height:280px;background:#1b1b1b;cursor:pointer;width:100%;padding:0}
         .portfolio-item img{width:100%;height:100%;object-fit:cover;transition:0.5s}
         .portfolio-item:hover img{transform:scale(1.08)}
         .portfolio-overlay{position:absolute;bottom:0;left:0;right:0;padding:1rem;background:linear-gradient(transparent,rgba(11,15,25,0.95));display:flex;justify-content:space-between}
@@ -128,7 +128,7 @@
         .contact-container{max-width:650px;margin:0 auto;background:var(--card-bg);border:1px solid var(--border);padding:2rem;border-radius:8px}
         .form-group{margin-bottom:1.2rem}
         .form-group label{display:block;margin-bottom:0.4rem;color:var(--gold);font-size:0.85rem;font-weight:600}
-        .form-group input,.form-group textarea,.form-group select{width:100%;padding:0.9rem;background:#0b0f19;border:1px solid var(--border);border-radius:4px;color:#fff;font-size:1rem;outline:none}
+        .form-group input,.form-group textarea,.form-group select{width:100%;padding:0.9rem;background:#111111;border:1px solid var(--border);border-radius:4px;color:#fff;font-size:1rem;outline:none}
         .form-group input:focus{border-color:var(--gold)}
         .gotcha-field{display:none !important}
         #form-status{display:none;margin-top:1rem;padding:1rem;border-radius:4px;text-align:center;font-weight:600}
@@ -136,7 +136,7 @@
         #form-status.error{background:rgba(239,68,68,0.2);border:1px solid #ef4444;color:#ef4444}
         
         .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25d366;color:#fff;border-radius:50px;padding:12px 18px;display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;box-shadow:0 4px 15px rgba(0,0,0,0.4);z-index:1000}
-        .trust-banner{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;padding:1.2rem 5%;background:rgba(22,28,45,0.4);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+        .trust-banner{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;padding:1.2rem 5%;background:rgba(27,27,27,0.4);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
         
         footer{border-top:1px solid var(--border);padding:3rem 5% 2rem;text-align:center;background:#070a12}
         .copyright{margin-top:2rem;color:#6b7280;font-size:0.8rem}
@@ -150,7 +150,7 @@
     
         /* Gallery: show whole photos, caption below, tap to enlarge */
         .portfolio-item{height:auto;display:block}
-        .portfolio-item img{height:auto;object-fit:contain;display:block;background:#0b0f19}
+        .portfolio-item img{height:auto;object-fit:contain;display:block;background:#111111}
         .portfolio-item:hover img{transform:none}
         .portfolio-overlay{position:static;background:none;padding:.7rem 1rem}
         #lightbox{display:none;position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.95);flex-direction:column;align-items:center;justify-content:center;padding:1rem;gap:.8rem}
@@ -184,7 +184,7 @@
             body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
             .whatsapp-float{display:none}
         }
-    </style>
+    .card-img{width:100%;height:220px;object-fit:cover;border-radius:10px;margin-bottom:1rem;display:block}.footer-agents{margin-top:.6rem;font-size:.85rem}.footer-agents a{color:var(--text-muted);text-decoration:none}.footer-agents a:hover{color:var(--gold)}.image-grid>.portfolio-item:nth-child(9){order:1}.image-grid>.portfolio-item:nth-child(3){order:2}.image-grid>.portfolio-item:nth-child(10){order:3}.image-grid>.portfolio-item:nth-child(11){order:4}.image-grid>.portfolio-item:nth-child(12){order:5}.image-grid>.portfolio-item:nth-child(13){order:6}.image-grid>.portfolio-item:nth-child(6){order:7}.image-grid>.portfolio-item:nth-child(16){order:8}.image-grid>.portfolio-item:nth-child(14){order:9}.image-grid>.portfolio-item:nth-child(15){order:10}.image-grid>.portfolio-item:nth-child(17){order:11}.image-grid>.portfolio-item:nth-child(18){order:12}.image-grid>.portfolio-item:nth-child(1){order:13}.image-grid>.portfolio-item:nth-child(2){order:14}.image-grid>.portfolio-item:nth-child(4){order:15}.image-grid>.portfolio-item:nth-child(5){order:16}.image-grid>.portfolio-item:nth-child(7){order:17}.image-grid>.portfolio-item:nth-child(8){order:18}</style>
 </head>
 <body>
 
@@ -196,7 +196,7 @@
         <div>
             <div class="hero-subtitle">Painter & Decorator • London NW10 • 5.0★ Rated (15 Genuine Reviews)</div>
             <h1>Your Home, Reimagined. Experience The Remis Touch.</h1>
-            <p>Blank walls into living spaces that inspire, calm and elevate everyday life. Sanctuary, natural light, timeless atmosphere.</p>
+            <p>Turning blank walls into living spaces that inspire, calm and elevate everyday life. Sanctuary, natural light, timeless atmosphere.</p>
             
             <div class="trust-row">
                 <span class="stars">★★★★★ 5.0 on Google (15 reviews)</span>
@@ -212,7 +212,7 @@
             <div class="location-tag">📍 Covering: Northwood, Notting Hill, Kensington, Chelsea, Hampstead, St John's Wood, Maida Vale, Richmond, Pinner, Willesden NW10 &amp; nearby North &amp; West London</div>
         </div>
         <div class="hero-img">
-            <img width="1200" height="1600" src="images/exterior-painting-victorian-terrace-london.jpg" alt="Exterior painting of a Victorian terrace in London by The Remis Touch" fetchpriority="high" decoding="async">
+            <img width="1200" height="1600" src="images/open-plan-kitchen-living-roof-lantern-painted.jpg" alt="Luxury open-plan kitchen and living room with roof lantern, freshly painted by The Remis Touch in London" fetchpriority="high" decoding="async">
         </div>
     </section>
 
@@ -234,7 +234,7 @@
         <div class="section-header"><h2>Rooms That Feel Like a Sanctuary</h2><div class="divider"></div><p>A room is never just walls. It is the backdrop to your life — morning light, quiet evenings, guests at the door. A serene sanctuary for rest, a bold hallway that makes an entrance, colour with timeless value year after year. We begin with your vision, then execute it flawlessly.</p></div>
         <div class="grid">
             <div class="card"><h3>Interior Painting</h3><p>Bedrooms that calm you, living rooms that gather people in, a bold hallway with presence. Walls, ceilings and woodwork finished so natural light moves beautifully across every surface.</p></div>
-            <div class="card"><h3>Exterior Painting</h3><p>House exteriors, rendered walls, brickwork, full weatherproof systems. Protecting your home with durable paint.</p></div>
+            <div class="card"><img class="card-img" width="1200" height="1600" loading="lazy" src="images/exterior-painting-victorian-terrace-london.jpg" alt="Freshly painted Victorian bay-fronted terrace exterior in London by The Remis Touch"><h3>Exterior Painting</h3><p>House exteriors, rendered walls, brickwork, full weatherproof systems. Protecting your home with durable paint.</p></div>
             <div class="card"><h3>Fences, Gates & Railings</h3><p>Wood and metal fence, gate and railing painting with proper preparation, rust treatment where needed, priming and durable finishing.</p></div>
         </div>
     </section>
@@ -259,7 +259,7 @@
             <button class="portfolio-item"><img width="1200" height="1600" src="images/hallway-after-painting-grey-walls-white-mouldings.jpg" alt="Hallway after painting, with grey walls and crisp white coving and door frames" loading="lazy"><span class="portfolio-overlay"><span>Hallway: Finished</span></span></button>
             <button class="portfolio-item"><img width="1200" height="1600" src="images/bedroom-furniture-covered-floor-protected.jpg" alt="Bedroom with furniture wrapped in plastic and floor covered in protective paper" loading="lazy"><span class="portfolio-overlay"><span>Bedroom: Fully Protected</span></span></button>
             <button class="portfolio-item"><img width="1200" height="1600" src="images/railings-rust-removal-wire-brush.jpg" alt="Painter removing rust from front railings with a wire brush before painting" loading="lazy"><span class="portfolio-overlay"><span>Railings: Rust Removal & Prep</span></span></button>
-            <button class="portfolio-item"><img width="1200" height="1600" src="images/open-plan-kitchen-living-roof-lantern-painted.jpg" alt="Open-plan kitchen and living room with a roof lantern and freshly painted walls" loading="lazy"><span class="portfolio-overlay"><span>Open-Plan Kitchen & Living</span></span></button>
+            <button class="portfolio-item"><img width="1200" height="1600" src="images/open-plan-kitchen-living-roof-lantern-painted.jpg" alt="Luxury open-plan kitchen and living room with roof lantern, freshly painted by The Remis Touch in London" loading="lazy"><span class="portfolio-overlay"><span>Open-Plan Kitchen & Living</span></span></button>
             <button class="portfolio-item"><img width="1200" height="1600" src="images/living-room-roof-lantern-painted-ceiling-walls.jpg" alt="Living room with roof lantern and freshly painted ceiling and walls" loading="lazy"><span class="portfolio-overlay"><span>Living Room: Ceiling & Walls</span></span></button>
             <button class="portfolio-item"><img width="1200" height="1600" src="images/entrance-hall-staircase-painted-spindles.jpg" alt="Entrance hall with painted white staircase spindles and mouldings" loading="lazy"><span class="portfolio-overlay"><span>Entrance Hall & Staircase</span></span></button>
             <button class="portfolio-item"><img width="1200" height="1600" src="images/large-living-room-painted.jpg" alt="Large living room with painted walls, coving and stepped ceiling" loading="lazy"><span class="portfolio-overlay"><span>Living Room Finish</span></span></button>
@@ -272,7 +272,7 @@
         </div>
     </section>
 
-    <section class="section" style="background:rgba(22,28,45,0.4)">
+    <section class="section" style="background:rgba(27,27,27,0.4)">
         <div class="section-header"><h2>Why NW10 Chooses The Remis Touch</h2><div class="divider"></div></div>
         <div class="grid">
             <div class="review-card"><div class="stars">★★★★★</div><p class="review-text">"Remis did an outstanding job painting our interior hallway and living room. Extremely professional, clean, and the finish is perfection. Highly recommended!"</p><strong>— David S. - Google Review</strong></div>
